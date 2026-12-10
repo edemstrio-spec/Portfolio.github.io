@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólió</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- FEJLÉC + OLDALVÁLTÓ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#modellek" class="logo">Portfólió<span>.</span></a>
+      <nav class="tabs" id="tabs">
+        <a href="#modellek" class="tab">Modellek</a>
+        <a href="#nexus" class="tab">Nexus</a>
+        <a href="#weboldal" class="tab">Weboldalam</a>
+        <a href="#roblox" class="tab">Roblox játékom</a>
+      </nav>
+      <button class="icon-btn" id="themeToggle" aria-label="Téma váltása">🌙</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 01. OLDAL: 3D MODELLEK ===== -->
+    <section class="page" id="modellek">
+      <div class="page__head">
+        <span class="page__num">01</span>
+        <h1>3D modellek</h1>
+        <p>Egy régi fejsze 3D modellje, amit Blenderben készítettem egy referenciakép alapján. Először a fej alapformáját raktam össze, utána jött a nyél és a részletek, például a kivágások a pengén. Kattints egy képre a nagyításhoz!</p>
+      </div>
+      <div class="gallery">
+        <figure class="item"><img src="kepek/balta-referencia.jpg" alt="Referenciakép" loading="lazy"><figcaption>Referenciakép</figcaption></figure>
+        <figure class="item"><img src="kepek/balta-modell-1.png" alt="Modell – perspektíva" loading="lazy"><figcaption>Modell – perspektíva</figcaption></figure>
+        <figure class="item"><img src="kepek/balta-modell-2.png" alt="Modell – oldalnézet" loading="lazy"><figcaption>Modell – oldalnézet</figcaption></figure>
+        <figure class="item"><img src="kepek/balta-modell-3.png" alt="Modell – fej részlete" loading="lazy"><figcaption>Modell – fej részlete</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== 02. OLDAL: NEXUS ===== -->
+    <section class="page" id="nexus">
+      <div class="page__head">
+        <span class="page__num">02</span>
+        <h1>Nexus</h1>
+        <p>A Nexus egy saját fejlesztésű, hangvezérelt AI asszisztens a számítógépemre. Szóval vagy írásban lehet neki parancsot adni: megnyit és bezár programokat, ír a Jegyzettömbbe vagy a VS Code-ba, üzenetet küld Discordon, és látja a kamerát vagy a képernyőt. Helyben futó nyelvi modellt, Whisper hangfelismerést és Piper hangkimenetet használ. Készítettem hozzá egy saját asztalt is: ez a Nexus OS.</p>
+      </div>
+      <div class="gallery">
+        <figure class="item"><img src="kepek/nexus-inditas.png" alt="Indítóképernyő" loading="lazy"><figcaption>Indítóképernyő</figcaption></figure>
+        <figure class="item"><img src="kepek/nexus-vezerlopult.webp" alt="Vezérlőpult" loading="lazy"><figcaption>Vezérlőpult</figcaption></figure>
+        <figure class="item"><img src="kepek/nexus-chat.png" alt="Beszélgetés és parancsok" loading="lazy"><figcaption>Beszélgetés és parancsok</figcaption></figure>
+        <figure class="item"><img src="kepek/nexus-os-asztal.webp" alt="Nexus OS asztal" loading="lazy"><figcaption>Nexus OS asztal</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== 03. OLDAL: WEBOLDALAM ===== -->
+    <section class="page" id="weboldal">
+      <div class="page__head">
+        <span class="page__num">03</span>
+        <h1>Weboldalam</h1>
+        <p>A saját weboldalam, ahol bemutatom magam és a projektjeimet. Két nyelven működik (magyarul és angolul), a lenyíló kártyákon pedig ott van a Roblox játékom, a Biome Breaker, és a két Discord szerverem, a NexVibe GLOBAL és a NexVibe HUN, mindegyikhez csatlakozás gombbal. A dizájnt és a kódot is én készítettem.</p>
+        <a href="https://edems2008.github.io" target="_blank" rel="noopener" class="btn btn--primary page__link">Megnézem az oldalt ↗</a>
+      </div>
+      <div class="gallery">
+        <figure class="item"><img src="kepek/weboldal-fooldal.png" alt="Főoldal" loading="lazy"><figcaption>Főoldal</figcaption></figure>
+        <figure class="item"><img src="kepek/weboldal-biome-breaker.webp" alt="Biome Breaker – a Roblox játékom" loading="lazy"><figcaption>Biome Breaker – a Roblox játékom</figcaption></figure>
+        <figure class="item"><img src="kepek/weboldal-nexvibe-global.webp" alt="NexVibe | GLOBAL Discord szerver" loading="lazy"><figcaption>NexVibe | GLOBAL Discord szerver</figcaption></figure>
+        <figure class="item"><img src="kepek/weboldal-nexvibe-hun.webp" alt="NexVibe | HUN Discord szerver" loading="lazy"><figcaption>NexVibe | HUN Discord szerver</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== 04. OLDAL: ROBLOX JÁTÉKOM ===== -->
+    <section class="page" id="roblox">
+      <div class="page__head">
+        <span class="page__num">04</span>
+        <h1>Biome Breaker – Roblox játékom</h1>
+        <p>A Biome Breaker az első Roblox játékom: egy obby (parkour) játék 100 checkpointtal és 10 különböző világgal. Van erdő, sivatag, kalóz, jég, láva, kísértet, űr és felhő világ is, és a játék 16 nyelven érhető el. Jelenleg Alpha verzióban van, és folyamatosan fejlesztem. A pályákat és a teljes felületet magam készítettem: napi jutalom, kupa bolt, építő mód, kamera mód, hibajelentés és saját admin panel is van benne. Lent megnézheted a trailert!</p>
+      </div>
+      <div class="video-wrap">
+        <video controls preload="metadata" playsinline poster="kepek/biome-breaker-poster.jpg">
+          <source src="video/biome-breaker.mp4" type="video/mp4">
+          A böngésződ nem tudja lejátszani a videót.
+        </video>
+      </div>
+      <div class="gallery">
+        <figure class="item"><img src="kepek/roblox-oldal.webp" alt="A játék oldala a Robloxon" loading="lazy"><figcaption>A játék oldala a Robloxon</figcaption></figure>
+        <figure class="item"><img src="kepek/roblox-vilagok.webp" alt="10 világ, 100 pálya" loading="lazy"><figcaption>10 világ, 100 pálya</figcaption></figure>
+        <figure class="item"><img src="kepek/fomenu.jpg" alt="Játék közben" loading="lazy"><figcaption>Játék közben</figcaption></figure>
+        <figure class="item"><img src="kepek/admin-panel.jpg" alt="Admin panel" loading="lazy"><figcaption>Admin panel</figcaption></figure>
+        <figure class="item"><img src="kepek/kepernyo-szerkeszto.jpg" alt="Képernyő szerkesztő" loading="lazy"><figcaption>Képernyő szerkesztő</figcaption></figure>
+        <figure class="item"><img src="kepek/napi-jutalom.jpg" alt="Napi jutalom" loading="lazy"><figcaption>Napi jutalom</figcaption></figure>
+        <figure class="item"><img src="kepek/kupa-bolt.jpg" alt="Kupa bolt" loading="lazy"><figcaption>Kupa bolt</figcaption></figure>
+        <figure class="item"><img src="kepek/nyelvvalaszto.jpg" alt="Nyelvválasztó" loading="lazy"><figcaption>Nyelvválasztó</figcaption></figure>
+        <figure class="item"><img src="kepek/ujdonsagok.jpg" alt="Újdonságok" loading="lazy"><figcaption>Újdonságok</figcaption></figure>
+        <figure class="item"><img src="kepek/epito-mod.jpg" alt="Építő mód" loading="lazy"><figcaption>Építő mód</figcaption></figure>
+        <figure class="item"><img src="kepek/kamera-mod.jpg" alt="Kamera mód" loading="lazy"><figcaption>Kamera mód</figcaption></figure>
+        <figure class="item"><img src="kepek/jatekos-kereso.jpg" alt="Játékoskereső" loading="lazy"><figcaption>Játékoskereső</figcaption></figure>
+        <figure class="item"><img src="kepek/jelentes.jpg" alt="Hibajelentés" loading="lazy"><figcaption>Hibajelentés</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- lapozó gombok az oldal alján -->
+    <div class="pager">
+      <a href="#" class="btn btn--ghost" id="prevPage">← Előző oldal</a>
+      <a href="#" class="btn btn--primary" id="nextPage">Következő oldal →</a>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Portfólió</footer>
+
+  <!-- NAGYÍTÓ (lightbox) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Bezárás">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Előző">‹</button>
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" alt="">
+    </div>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Következő">›</button>
+    <div class="lb-bar">
+      <span id="lbCaption"></span>
+      <span class="lb-hint">Görgő / dupla katt: nagyítás · húzd: mozgatás · Esc: bezárás</span>
+      <span id="lbCount"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
